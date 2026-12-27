@@ -1,0 +1,16 @@
+services :
+  postgresql :
+    image : postgres:18
+    container_name : postgresql
+    restart : unless-stopped
+    environment :
+      POSTGRES_USER : postgres
+      POSTGRES_PASSWORD : ${DB_PASSWORD}
+      POSTGRES_DB : postgres
+    ports :
+      - "127.0.0.1:5432:5432"
+    volumes :
+      - confirmili_data:/var/lib/postgresql 
+
+volumes:
+  confirmili_data:
