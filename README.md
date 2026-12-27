@@ -38,3 +38,24 @@ Version 1 will start with a web chat, then add Messenger and WhatsApp.
 ## Status
 
 Design in progress. Development is starting.
+
+
+## Project structure
+
+```
+Confirmili/
+├── backend/
+│   ├── src/
+│   │   ├── agent/        # conversation workflow, LLM calls, RAG, text-to-SQL
+│   │   ├── api/          # FastAPI routes
+│   │   └── db/           # database connection, table classes, transactions
+│   ├── tests/            # automated tests
+│   └── pyproject.toml    # Python dependencies and project settings
+├── data/
+│   ├── sample_data/      # example products used to fill the database
+│   └── test_data/        # test questions with their expected results
+├── frontend/             # web chat
+├── .env                  # the virtual env
+├── .gitignore            # files Git must not track
+└── README.md
+```
