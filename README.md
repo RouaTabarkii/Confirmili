@@ -13,7 +13,7 @@ Manual handling can also lead to orders being processed out of arrival order.
 - **Customers** who want to check products and place orders.
 - **Shop owners** who want to receive and follow those orders.
 
-## What version 1 does
+## What the MVP does
 
 1. The customer sends a text message in Darija (Arabizi), French or English.
 2. The assistant searches the shop's database for the product.
@@ -29,7 +29,7 @@ Manual handling can also lead to orders being processed out of arrival order.
 
 Version 1 will start with a web chat, then add Messenger and WhatsApp.
 
-## Not in version 1
+## Not in the MVP
 
 - Voice messages and voice calls
 - TikTok and Instagram
